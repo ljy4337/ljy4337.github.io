@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>고객지원 · WeatherIsland</title>
+  <style>
+:root {
+  color-scheme: light dark;
+  --paper: #f4f7fa;
+  --surface: #fff;
+  --ink: #162637;
+  --muted: #455769;
+  --link: #075f77;
+  --line: #d0dce5;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0f1822;
+    --surface: #141f2a;
+    --ink: #e9f2fa;
+    --muted: #becdd9;
+    --link: #9de7f5;
+    --line: #3a5063;
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.72 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.wrap { width: min(46rem, 100% - 2rem); margin-inline: auto; }
+.skip {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0.5rem;
+  padding: 0.55rem 1rem;
+  background: var(--surface);
+  transform: translateY(-130%);
+}
+.skip:focus { transform: none; }
+.brand { display: block; font-weight: 750; font-size: 1.25rem; }
+.site-header { padding-block: 1.6rem 1.35rem; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1.35rem; margin-top: 0.4rem; }
+.site-nav a { padding-block: 0.3rem; }
+a { color: var(--link); text-underline-offset: 0.18em; }
+a:focus-visible { outline: 0.17rem solid var(--link); outline-offset: 0.2rem; }
+.site-nav [aria-current="page"] { font-weight: 700; }
+main {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: clamp(1rem, 5vw, 2.6rem);
+}
+h1, h2, h3 { line-height: 1.35; margin: 0; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.45rem); }
+h2 { font-size: 1.38rem; }
+h3 { font-size: 1.07rem; }
+.lead { color: var(--muted); font-size: 1.06rem; }
+section { border-top: 1px solid var(--line); padding-top: 1.6rem; margin-top: 1.6rem; }
+p { margin-block: 0.7rem; }
+ul, ol { padding-inline-start: 1.45rem; }
+li + li { margin-top: 0.55rem; }
+dt { margin-top: 0.8rem; font-weight: 720; }
+dd { margin: 0.18rem 0 0; color: var(--muted); }
+.contents { padding: 0.75rem 1rem; background: var(--paper); border-radius: 0.65rem; }
+.contents p { margin: 0; font-weight: 710; }
+.contents ul { margin-block: 0.3rem 0; }
+footer { color: var(--muted); font-size: 0.9rem; padding-block: 1.4rem; }
+
+@media print {
+  body { font-size: 10pt; }
+  .wrap { width: 100%; }
+  .skip, .site-nav, .contents { display: none; }
+  main { border: 0; padding: 0; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <header class="wrap site-header">
+    <strong class="brand">WeatherIsland</strong>
+    <nav class="site-nav" aria-label="WeatherIsland 문서">
+      <a href="./">앱 미리보기</a>
+      <a href="support.html" aria-current="page">고객지원</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <h1>고객지원</h1>
+    <p class="lead">날씨 조회, 브리핑 알림, 날씨 카드 또는 구독에 문제가 있으면 아래에서 해당하는 항목을 확인해 주세요.</p>
+    <nav class="contents" aria-label="고객지원 목차">
+      <p>빠르게 찾기</p>
+      <ul>
+        <li><a href="#weather">날씨가 갱신되지 않아요</a></li>
+        <li><a href="#briefing">예약한 알림이 오지 않아요</a></li>
+        <li><a href="#activity">날씨 카드가 보이지 않아요</a></li>
+        <li><a href="#billing">구독을 복원하거나 해지하고 싶어요</a></li>
+        <li><a href="#contact">문의하기</a></li>
+      </ul>
+    </nav>
+    <section id="weather">
+      <h2>날씨가 갱신되지 않아요</h2>
+      <p>네트워크 연결과 iPhone 설정의 WeatherIsland 위치 권한을 확인한 후 앱 홈에서 아래로 당겨 새로고침해 주세요. 위치 권한을 허용해도 iPhone이 현재 위치를 가져오지 못하면 잠시 뒤 다시 시도해 주세요. 마지막 관측을 표시하는 경우 화면에서 관측 시각을 확인할 수 있습니다.</p>
+      <p>주변 측정소에 자료가 없거나 자료가 늦게 들어오면 대기질 수치가 표시되지 않을 수 있습니다.</p>
+    </section>
+    <section id="briefing">
+      <h2>예약한 알림이 오지 않아요</h2>
+      <ol>
+        <li>WeatherIsland의 설정에서 ‘날씨 알림’을 열고 브리핑을 켰는지, 받을 시각과 요일이 맞는지 확인합니다.</li>
+        <li>iPhone 설정에서 WeatherIsland의 알림을 허용하고, 배너와 집중 모드 설정을 확인합니다.</li>
+        <li>구독 상태와 네트워크 연결을 확인해 주세요. 서버 데이터를 삭제했다면 앱 설정의 ‘앱 정보 및 도움말’에서 ‘서버 연결 다시 시작’을 누른 뒤 예약을 확인해 주세요.</li>
+      </ol>
+      <p>문의할 때 예정 시각과 시간대, 배너가 없었는지 혹은 배너는 왔지만 날씨 카드가 보이지 않았는지를 적어 주세요.</p>
+    </section>
+    <section id="activity">
+      <h2>날씨 카드가 보이지 않아요</h2>
+      <p>iPhone 설정에서 WeatherIsland의 ‘실시간 현황’이 허용돼 있는지 확인해 주세요. 알림 허용과 실시간 현황은 별도 설정입니다. 다이내믹 아일랜드가 있는 모델에서는 길게 눌러 상세 내용을 확인할 수 있습니다. 집중 모드, 다른 실시간 현황 및 iOS 상태에 따라 표시 방식이나 갱신 시각이 달라질 수 있습니다.</p>
+      <p>이동한 새 지역이 표시되지 않을 때는 ‘앱 정보 및 도움말’의 이동 중 날씨 갱신 항목에서 위치 및 백그라운드 설정을 확인해 주세요.</p>
+    </section>
+    <section id="billing">
+      <h2>구독을 복원하거나 해지하고 싶어요</h2>
+      <ul>
+        <li><strong>복원.</strong> 결제에 사용한 Apple 계정으로 로그인한 뒤 WeatherIsland의 구독 화면에서 ‘구매 복원’을 선택합니다.</li>
+        <li><strong>자동 갱신 해지.</strong> iPhone의 설정에서 Apple 계정의 ‘구독’을 열고 WeatherIsland를 관리합니다.</li>
+        <li><strong>결제 내역과 환불.</strong> <a href="https://support.apple.com/ko-kr/billing">Apple 구독 및 청구 지원</a> 또는 <a href="https://support.apple.com/ko-kr/118223">Apple 환불 요청 안내</a>를 확인해 주세요.</li>
+      </ul>
+      <p>서버 데이터를 삭제해도 Apple 구독은 유지됩니다. 자동 갱신을 중단하려면 Apple의 구독 관리 화면에서 구독을 취소해 주세요.</p>
+    </section>
+    <section id="contact">
+      <h2>문의하기</h2>
+      <p>앱 사용과 구독, 개인정보 열람·정정·삭제에 관한 문의는 아래 이메일로 보내 주세요.</p>
+      <p>두비에이블(Do Be Able) · <a href="mailto:ljy4337@icloud.com">ljy4337@icloud.com</a></p>
+      <p>앱 버전과 iOS 버전, 문제가 발생한 시각과 증상을 알려 주세요. 스크린샷에서는 위치와 결제 정보를 가려 주세요. 비밀번호, 인증 코드, 카드 번호는 보내지 마세요.</p>
+    </section>
+  </main>
+  <footer class="wrap">WeatherIsland · 두비에이블(Do Be Able)</footer>
+</body>
+</html>
