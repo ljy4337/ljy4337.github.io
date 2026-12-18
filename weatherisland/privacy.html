@@ -94,7 +94,7 @@ footer { color: var(--muted); font-size: 0.9rem; padding-block: 1.4rem; }
   </header>
   <main class="wrap" id="main" tabindex="-1">
     <h1>개인정보 처리방침</h1>
-    <p>시행일 <time datetime="2026-12-17">2026년 12월 17일</time></p>
+    <p>시행일 <time datetime="2026-12-18">2026년 12월 18일</time></p>
     <p class="lead">두비에이블(Do Be Able)은 WeatherIsland에서 지역 날씨를 보여 주고 알림과 실시간 현황을 제공하기 위해 정보를 처리합니다. 위치 접근은 iPhone 설정에서 끌 수 있고, 앱의 ‘서버 데이터 삭제’로 등록을 지울 수 있습니다.</p>
     <nav class="contents" aria-label="방침 목차">
       <p>본문 목차</p>
@@ -110,14 +110,14 @@ footer { color: var(--muted); font-size: 0.9rem; padding-block: 1.4rem; }
     </nav>
     <section id="data">
       <h2>처리하는 정보와 목적</h2>
-      <p>별도의 회원 가입은 필요하지 않습니다. 기기별로 설정과 발송 내역을 구분하기 위해 아래 정보가 앱 설치 식별자와 연결될 수 있습니다. 앱은 광고를 위해 사용자를 추적하거나 개인정보를 판매하지 않습니다.</p>
+      <p>회원 가입 없이 모든 기능을 무료로 이용할 수 있습니다. 기기별로 설정과 발송 내역을 구분하기 위해 아래 정보가 앱 설치 식별자와 연결될 수 있습니다. 앱은 광고를 위해 사용자를 추적하거나 개인정보를 판매하지 않습니다.</p>
       <dl>
         <dt>현재 위치와 날씨</dt>
         <dd>iPhone에서 받은 위도·경도를 소수점 둘째 자리까지 반올림해 날씨를 조회합니다. 반올림한 좌표, 지역명, 시간대를 사용해 현지 예보를 표시합니다. 위치를 ‘항상’ 허용하면 iPhone이 주요 위치 변화를 감지할 때 지역을 갱신할 수 있습니다.</dd>
         <dt>브리핑과 실시간 현황</dt>
         <dd>설치 식별자와 기기 인증 정보, 알림과 실시간 현황의 푸시 토큰, 시각·요일과 알림 종류, 카드 표시 설정을 사용합니다. 설치별로 발송 설정을 유지하고 일치하는 기기에 전달하기 위한 정보입니다. 초기 설치 인증 요청의 접속 IP는 과도한 요청을 제한하는 데 사용합니다.</dd>
-        <dt>Apple 구매 정보가 있는 경우</dt>
-        <dd>구매 내역을 복원하거나 이용 권한을 확인할 때 Apple 거래 식별자, 앱에서 구매를 연결하는 식별자와 구매·환불 상태를 사용합니다. 구독에는 만료 시각과 갱신·결제 유예·철회 상태도 포함됩니다. Apple이 처리하는 결제 카드 번호와 Apple 계정 비밀번호는 앱에서 수집하지 않습니다.</dd>
+        <dt>앱 설치 환경 확인</dt>
+        <dd>앱이 Apple의 서명을 확인한 뒤 기기에서 앱 식별자와 배포 환경을 확인해 연결할 서버를 선택합니다. 이 과정에서 구매 내역이나 거래 식별자를 날씨 서버로 보내지 않습니다.</dd>
         <dt>선택한 오류 진단</dt>
         <dd>공유를 켜면 앱과 iOS의 버전, 기기 종류, 오류 발생 시각, 오류 코드와 호출 스택 등의 기술 정보를 전송합니다. 오류 원인을 확인하기 위한 설정이며 언제든지 해제할 수 있습니다.</dd>
         <dt>고객 문의</dt>
@@ -133,32 +133,31 @@ footer { color: var(--muted); font-size: 0.9rem; padding-block: 1.4rem; }
     <section id="retention">
       <h2>보유 기간과 파기</h2>
       <ul>
-        <li><strong>일반 기기 등록.</strong> 마지막 연결로부터 30일을 기준으로 정리합니다. 유효한 구독이 있으면 앱을 열지 않아도 발송할 수 있도록 등록을 유지합니다. 구독 만료 시 마지막 연결과 만료일 중 늦은 날이 기준이 될 수 있으며, Apple의 확인이 지연되면 정리가 늦어질 수 있습니다.</li>
+        <li><strong>일반 기기 등록.</strong> 마지막 연결로부터 30일을 기준으로 정리합니다.</li>
         <li><strong>선택 진단.</strong> 전송 대기 보고서는 기기에서 최대 7일, 수신한 보고서는 서버에서 최대 30일 보유합니다. 공유를 끄면 기기의 전송 대기 보고서를 지우고 연결이 가능한 때 서버 기록의 삭제를 요청합니다.</li>
-        <li><strong>기기 등록 삭제.</strong> 삭제 요청을 처리하면 기기 등록과 해당 설치의 서버 이벤트를 지우고, 삭제 재요청을 확인할 인증값의 해시는 30일 뒤 정리하도록 예약합니다. 구독 확인 기록은 별도로 관리하며 Apple 구독은 유지됩니다. 활성 저장소에서 지운 시점과 복구 이력이 만료되는 시점은 다를 수 있습니다.</li>
+        <li><strong>기기 등록 삭제.</strong> 삭제 요청을 처리하면 기기 등록과 해당 설치의 서버 이벤트를 지우고, 삭제 재요청을 확인할 인증값의 해시는 30일 뒤 정리하도록 예약합니다. 활성 저장소에서 지운 시점과 복구 이력이 만료되는 시점은 다를 수 있습니다.</li>
         <li><strong>발송 대기 기록.</strong> 예약 브리핑과 날씨 변화 알림의 전송 대기열 및 실패 대기열은 각각 최대 24시간 보관하도록 설정했습니다. 이 설정은 각 대기열에 적용됩니다. 알림을 보낼 수 있는 기한이나 원래 등록 정보의 보유 기간과는 별개입니다.</li>
         <li><strong>Apple 알림 전송.</strong> 알림을 바로 전달할 수 없을 때를 대비해 서버가 Apple에 보내는 일반 날씨 알림의 만료 시각을 전송 요청 시점부터 최대 5분으로 지정합니다. 실시간 현황 시작·갱신은 즉시 한 번만 전달하도록 요청하고, 종료 요청에는 1시간의 기한을 둡니다. 이 값은 <a href="https://developer.apple.com/documentation/usernotifications/sending-notification-requests-to-apns">Apple의 알림 재전송 기준</a>에 쓰이며, 기기에 표시될 시각이나 모든 기록의 삭제 시각을 보장하지 않습니다.</li>
         <li><strong>서버 기록과 복구.</strong> Cloudflare가 제공하는 <a href="https://developers.cloudflare.com/workers/observability/logs/workers-logs/">Workers 내장 로그</a>는 최대 7일간 보관됩니다. <a href="https://developers.cloudflare.com/durable-objects/api/sqlite-storage-api/">SQLite 저장소의 시점 복구 기능</a>은 과거 30일 이내의 상태를 복원할 수 있습니다. 서비스에서 삭제한 정보가 복구 이력에 남을 수 있습니다.</li>
         <li><strong>이용 기록.</strong> 서버는 설치별 기술 이벤트를 최근 200건까지 보관합니다. 새 기록이 쌓이면 오래된 순서로 지우며 기기 등록 삭제나 비활성 만료 처리 때도 지웁니다. 기기의 날씨 카드 상태와 작동 기록, 선택한 오류 진단은 별도로 관리합니다.</li>
         <li><strong>지역별 예보.</strong> 서버는 여러 기기가 공유하는 지역별 예보를 저장 후 15분 이내에만 다시 사용하고, 정리 작업이 실행되면 기한이 지난 예보를 지웁니다. 별도로 보관하는 기기별 등록 정보에는 위의 기기 등록 기간이 적용됩니다.</li>
         <li><strong>등록 만료 표시.</strong> 비활성 만료 때 기기의 위치와 인증값을 삭제한 뒤, 이전 등록으로 다시 접근하면 재등록이 필요함을 알릴 수 있도록 만료 상태를 남깁니다. 이 표식에는 자동 삭제 기한이 없습니다.</li>
-        <li><strong>구매 권한 확인.</strong> 구매 내역이 있는 경우 복원 및 환불 상태 확인을 위한 권한 기록은 기기 등록과 별개로 남습니다. 만료·철회 시점에 자동으로 지워지지 않습니다. 보유 내역 확인이나 삭제 요청은 아래 문의처로 할 수 있습니다.</li>
         <li><strong>고객 문의.</strong> 문의는 Apple의 iCloud 메일 주소로 받습니다. 답변과 후속 조치가 끝나면 더 이상 필요하지 않은 메일과 첨부파일을 삭제합니다. iCloud.com의 기본 삭제 방식에서는 메일을 휴지통에 옮기기만 하면 30일간 남을 수 있습니다. 법령에 따라 보존할 의무가 있는 자료는 해당 근거에 따라 필요한 범위만 분리해 보관합니다.</li>
       </ul>
     </section>
     <section id="providers">
       <h2>외부 서비스와 국외 이전</h2>
-      <p>앱과 서버는 날씨 조회, 기기 인증, 알림 전달, 구매 확인이나 문의에 필요한 정보를 해당 기능을 사용할 때 통신망을 통해 전송합니다. 서비스 운영에 필요한 처리를 외부 사업자가 맡으며, 국내에서 사용하더라도 요청 경로와 서비스에 따라 해외에서 처리되거나 저장될 수 있습니다.</p>
+      <p>앱과 서버는 날씨 조회, 기기 인증, 알림 전달이나 문의에 필요한 정보를 해당 기능을 사용할 때 통신망을 통해 전송합니다. 서비스 운영에 필요한 처리를 외부 사업자가 맡으며, 국내에서 사용하더라도 요청 경로와 서비스에 따라 해외에서 처리되거나 저장될 수 있습니다.</p>
       <dl>
         <dt>Cloudflare의 날씨 서버와 알림 대기열</dt>
-        <dd>앱이 날씨를 조회하거나 기기와 알림 설정을 등록할 때 서버에 암호화된 연결로 정보를 전송합니다. Workers에서 요청을 처리하고 Durable Objects에 기기별 설정과 구독 상태 등을 저장합니다. 정시 발송 대기열에는 설치 식별자와 회차 시각이, 날씨 변화 대기열에는 설치 식별자, 지역 감시 등록을 구분하는 값, 지역 정보와 변화 발생 시각이 포함됩니다.</dd>
+        <dd>앱이 날씨를 조회하거나 기기와 알림 설정을 등록할 때 서버에 암호화된 연결로 정보를 전송합니다. Workers에서 요청을 처리하고 Durable Objects에 기기별 설정과 알림 등록 정보 등을 저장합니다. 정시 발송 대기열에는 설치 식별자와 회차 시각이, 날씨 변화 대기열에는 설치 식별자, 지역 감시 등록을 구분하는 값, 지역 정보와 변화 발생 시각이 포함됩니다.</dd>
         <dd>Cloudflare의 기본 구성에서는 <a href="https://developers.cloudflare.com/workers/configuration/placement/">요청을 받은 곳 근처에서 서버 코드를 실행</a>하고, <a href="https://developers.cloudflare.com/durable-objects/reference/data-location/">저장소를 처음 요청한 곳 근처에 배치</a>합니다. <a href="https://developers.cloudflare.com/queues/configuration/data-location/">대기열은 전 세계 네트워크에서 처리·저장</a>될 수 있습니다. 국내에서 앱을 사용해도 정보가 해외에서 처리될 수 있습니다. <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Cloudflare, Inc.의 데이터 처리 계약</a> · <a href="mailto:legal@cloudflare.com">Cloudflare 개인정보 문의</a></dd>
         <dd>Cloudflare, Inc.(미국)의 네트워크는 처리 국가를 한 곳으로 고정하지 않습니다. 실제 경유·저장 국가는 요청과 저장소에 따라 달라집니다. <a href="https://www.cloudflare.com/network/">서비스 지역</a>과 <a href="https://www.cloudflare.com/gdpr/subprocessors/">처리 업체 목록</a>을 확인할 수 있습니다. 데이터 처리 계약상 보유 기준은 서비스 계약이 끝나거나 계약 이행을 위한 처리가 더 이상 필요하지 않게 되는 시점 중 이른 때입니다. 앱에서 설정한 기간은 <a href="#retention">보유 기간과 파기</a>에 안내합니다.</dd>
         <dt>Apple의 날씨 조회·인증·발송</dt>
         <dd>날씨와 지명을 조회할 때 반올림한 좌표를 사용합니다. 설치 인증에는 App Attest를 이용하며, 알림이나 날씨 카드를 보낼 때 APNs로 기기별 푸시 토큰과 표시할 내용 등을 전송합니다.</dd>
         <dd>Apple의 WeatherKit, 지명 조회, App Attest, APNs는 서비스별로 처리하는 정보가 다릅니다. 이 서비스들의 개별 처리 국가와 보관 기간은 Apple이 공개한 자료만으로 특정할 수 없습니다. <a href="https://www.apple.com/kr/legal/privacy/contact/">Apple 개인정보 보호 문의</a></dd>
-        <dt>Apple의 구독·메일 서비스</dt>
-        <dd>구매·복원·갱신 등을 확인할 때 Apple 거래 식별자와 구독 상태를 사용합니다. Apple이 <a href="https://www.apple.com/legal/privacy/data/ko/app-store/">재무 보고와 재다운로드를 위해 관리하는 거래 기록</a>은 앱의 기기 등록을 삭제해도 유지될 수 있습니다. 이메일로 문의하면 회신 주소와 문의 내용, 첨부파일이 iCloud Mail로 전달됩니다.</dd>
+        <dt>Apple의 앱 배포·메일 서비스</dt>
+        <dd>이메일로 문의하면 회신 주소와 문의 내용, 첨부파일이 iCloud Mail로 전달됩니다.</dd>
         <dd>한국 <a href="https://www.apple.com/legal/internet-services/itunes/kr/terms.html">App Store 약관</a>과 <a href="https://www.apple.com/legal/internet-services/icloud/kr/terms.html">iCloud 약관</a>에는 Apple Services Pte. Ltd.(싱가포르)가 명시돼 있습니다. <a href="https://www.apple.com/legal/privacy/kr/">Apple의 한국 개인정보 처리방침</a>은 이 법인이 수집한 정보가 미국, 유럽연합, 영국 등 여러 지역의 서버로 이전될 수 있으며, 수집·이용 목적을 달성하고 보유할 법적 또는 사업상 필요가 없어질 때까지 보관한다고 설명합니다. <a href="mailto:privacyoffice_korea@apple.com">Apple 개인정보 문의</a></dd>
         <dt>한국환경공단 에어코리아</dt>
         <dd>국내 대기질 자료를 조회할 경우 서버가 측정소를 선택합니다. 에어코리아에는 측정소 목록이나 해당 측정소의 관측 자료를 요청하며 사용자의 좌표, 기기 식별자와 푸시 토큰은 보내지 않습니다.</dd>
@@ -175,7 +174,7 @@ footer { color: var(--muted); font-size: 0.9rem; padding-block: 1.4rem; }
       <h2>권한 변경, 삭제 및 권리 행사</h2>
       <ul>
         <li><strong>위치 권한.</strong> iPhone에서 <a href="#location">위치정보 이용을 중단</a>할 수 있습니다. 등록 정보 전체를 삭제하려면 아래 절차를 따르세요.</li>
-        <li><strong>기기 등록 삭제.</strong> 앱 정보 및 도움말에서 ‘서버 데이터 삭제’를 선택할 수 있습니다. 서버에서 삭제가 완료되면 이 기기의 지역 감시와 예약 발송이 중단됩니다. 이 요청으로 기존 문의 메일이나 별도의 구독 권한 기록까지 지워지지는 않습니다. 이미 기기에 표시된 알림은 iPhone에서 직접 삭제할 수 있습니다. App Store 구독은 iPhone 설정의 구독 메뉴에서 따로 관리합니다.</li>
+        <li><strong>기기 등록 삭제.</strong> 앱 정보 및 도움말에서 ‘서버 데이터 삭제’를 선택할 수 있습니다. 서버에서 삭제가 완료되면 이 기기의 지역 감시와 예약 발송이 중단됩니다. 이 요청으로 기존 문의 메일까지 지워지지는 않습니다. 이미 기기에 표시된 알림은 iPhone에서 직접 삭제할 수 있습니다.</li>
         <li><strong>오류 진단.</strong> 앱 정보 및 도움말의 ‘오류 진단 정보 공유’ 설정을 끌 수 있습니다.</li>
         <li><strong>권리 행사.</strong> 이용자는 열람·정정·삭제·처리정지와 동의 철회를 요청할 수 있습니다. <a href="mailto:ljy4337@icloud.com">개인정보 문의 메일</a>로 요청할 권리와 확인할 내용을 알려 주세요. 확인에 추가 자료가 필요한 경우 요청 범위에 맞춰 안내합니다. 인증 코드나 결제 수단은 이메일로 보내지 마세요.</li>
       </ul>
@@ -185,7 +184,7 @@ footer { color: var(--muted); font-size: 0.9rem; padding-block: 1.4rem; }
     <section id="contact">
       <h2>문의와 시행일</h2>
       <p>운영 및 개인정보 문의 · 두비에이블(Do Be Able) 고객지원 · <a href="mailto:ljy4337@icloud.com">ljy4337@icloud.com</a></p>
-      <p>방침이 바뀌면 적용일과 핵심 변경 내용을 이 페이지에서 확인할 수 있도록 안내합니다.</p>
+      <p>2026년 12월 18일에 무료 출시를 반영해 구매 확인 관련 안내를 삭제하고, 앱 설치 환경 확인과 기기 등록 보유 기간에 관한 설명을 수정했습니다. 최초 시행일은 2026년 12월 17일입니다.</p>
     </section>
   </main>
   <footer class="wrap">WeatherIsland · 두비에이블(Do Be Able)</footer>
