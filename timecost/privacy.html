@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>개인정보 처리방침 · TimeCost</title>
+  <style>
+:root {
+  color-scheme: light dark;
+  --paper: #f4f7fa;
+  --surface: #fff;
+  --ink: #162637;
+  --muted: #455769;
+  --link: #075f77;
+  --line: #d0dce5;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0f1822;
+    --surface: #141f2a;
+    --ink: #e9f2fa;
+    --muted: #becdd9;
+    --link: #9de7f5;
+    --line: #3a5063;
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.72 "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.wrap { width: min(46rem, 100% - 2rem); margin-inline: auto; }
+.skip {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0.5rem;
+  padding: 0.55rem 1rem;
+  background: var(--surface);
+  transform: translateY(-130%);
+}
+.skip:focus { transform: none; }
+.brand { display: block; font-weight: 750; font-size: 1.25rem; }
+.site-header { padding-block: 1.6rem 1.35rem; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1.35rem; margin-top: 0.4rem; }
+.site-nav a { padding-block: 0.3rem; }
+a { color: var(--link); text-underline-offset: 0.18em; }
+a:focus-visible { outline: 0.17rem solid var(--link); outline-offset: 0.2rem; }
+.site-nav [aria-current="page"] { font-weight: 700; }
+main {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: clamp(1rem, 5vw, 2.6rem);
+}
+h1, h2, h3 { line-height: 1.35; margin: 0; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.45rem); }
+h2 { font-size: 1.38rem; }
+h3 { font-size: 1.07rem; }
+.lead { color: var(--muted); font-size: 1.06rem; }
+section { border-top: 1px solid var(--line); padding-top: 1.6rem; margin-top: 1.6rem; }
+p { margin-block: 0.7rem; }
+ul, ol { padding-inline-start: 1.45rem; }
+li + li { margin-top: 0.55rem; }
+dt { margin-top: 0.8rem; font-weight: 720; }
+dd { margin: 0.18rem 0 0; color: var(--muted); }
+.contents { padding: 0.75rem 1rem; background: var(--paper); border-radius: 0.65rem; }
+.contents p { margin: 0; font-weight: 710; }
+.contents ul { margin-block: 0.3rem 0; }
+footer { color: var(--muted); font-size: 0.9rem; padding-block: 1.4rem; }
+
+@media print {
+  body { font-size: 10pt; }
+  .wrap { width: 100%; }
+  .skip, .site-nav, .contents { display: none; }
+  main { border: 0; padding: 0; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <header class="wrap site-header">
+    <strong class="brand">TimeCost</strong>
+    <nav class="site-nav" aria-label="TimeCost 문서">
+      <a href="support.html">고객지원</a>
+      <a href="privacy.html" aria-current="page">개인정보 처리방침</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <h1>개인정보 처리방침</h1>
+    <p>시행일 <time datetime="2026-12-20">2026년 12월 20일</time></p>
+    <p class="lead">두비에이블(Do Be Able)은 TimeCost에서 선택한 앱의 사용시간을 시급으로 환산하고 사용자가 설정한 한도와 잠금을 적용합니다. 회원가입 없이 이용할 수 있으며 사용시간과 환산 결과를 개발자에게 전송하지 않습니다.</p>
+    <section>
+      <h2>기기에서 처리하는 정보</h2>
+      <dl>
+        <dt>스크린 타임 활동</dt>
+        <dd>사용자가 권한을 허용하면 Apple의 보호된 보고서 확장에서 선택한 앱의 사용시간, 금액, 합계와 순위를 계산하고 표시합니다. 해당 활동과 계산 결과는 확장 밖으로 내보내거나 별도 기록 파일에 저장하지 않습니다.</dd>
+        <dt>사용자가 정한 값</dt>
+        <dd>직접 입력한 시급, 앱을 구분하는 Apple 선택 토큰, 사용 한도, 시간 잠금, 일시 해제 상태, 차단 문구, 초기 설정 완료 여부를 기기 안에서 관리합니다. 시급은 환산 기준으로만 씁니다.</dd>
+        <dt>잠금 적용과 복구</dt>
+        <dd>앱과 확장은 기기의 공유 저장소와 iOS의 일정 및 차단 기능을 사용합니다. 잠금 상태를 복구하기 위해 설정 식별자, 시각, 한도 도달 등 시스템 이벤트를 기기에 보관합니다. 대기 중인 이벤트 기록은 최근 300개까지 유지합니다.</dd>
+      </dl>
+    </section>
+    <section>
+      <h2>보관과 삭제</h2>
+      <p>설정은 변경하거나 앱을 삭제할 때까지 기기에 유지됩니다. 목록에서 앱을 빼면 해당 앱의 일일 한도는 해제됩니다. 이미 시작된 시간 잠금은 만료되거나 직접 해제할 때까지 남을 수 있습니다. 재선택을 위한 토큰, 이전 설정의 복구 사본이나 기존 버전의 진단 기록은 앱 삭제 전까지 남을 수 있습니다.</p>
+      <p>iPhone 설정의 스크린 타임에서 접근 권한을 취소하면 보고와 차단 기능이 제한됩니다. 기기의 앱 데이터를 지우려면 ‘앱 삭제’를 선택하세요. 앱 정리하기는 데이터를 남길 수 있습니다. Apple이 관리하는 스크린 타임 기록과 기기 백업에는 Apple의 설정과 정책이 적용됩니다.</p>
+    </section>
+    <section>
+      <h2>외부 전송과 웹페이지</h2>
+      <p>TimeCost에는 광고, 분석, 추적 SDK가 없습니다. 앱의 사용 기록과 설정을 외부 서버에 전송하거나 제3자에게 제공·판매하지 않습니다. 앱의 주요 기능은 개발자 서버에 연결하지 않습니다.</p>
+      <p>지원 및 개인정보 페이지는 GitHub Pages에 게시됩니다. 페이지를 방문하면 GitHub가 보안을 위해 IP 주소를 기록합니다. 자세한 내용은 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages 안내</a>와 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보 처리방침</a>에서 확인할 수 있습니다. 외부 사이트를 직접 열면 해당 사이트 정책이 적용됩니다.</p>
+    </section>
+    <section id="contact">
+      <h2>문의 및 권리 행사</h2>
+      <p>운영 및 개인정보 문의 · 두비에이블(Do Be Able) 고객지원 · <a href="mailto:ljy4337@icloud.com?subject=TimeCost">ljy4337@icloud.com</a></p>
+      <p>직접 이메일을 보내면 회신 주소, 문의 내용과 첨부파일을 Apple의 iCloud Mail로 받아 답변과 문제 해결에 사용합니다. 후속 조치가 끝나면 법령에 따라 보관해야 하는 자료를 제외하고 불필요한 메일과 첨부파일을 삭제합니다. 휴지통과 백업의 보관 기간은 메일 서비스 설정에 따라 달라질 수 있습니다. 사용 기록이나 시급은 보내지 마세요.</p>
+      <p>개인정보의 열람, 정정, 삭제, 처리정지 또는 동의 철회는 위 주소로 요청할 수 있습니다. 운영자가 기기에 저장된 정보에 원격으로 접근하거나 삭제할 수는 없습니다. 처리방침이 변경되면 이 페이지에 변경 내용과 시행일을 안내합니다.</p>
+    </section>
+  </main>
+  <footer class="wrap">TimeCost · 두비에이블(Do Be Able)</footer>
+</body>
+</html>

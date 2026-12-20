@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>고객지원 · TimeCost</title>
+  <style>
+:root {
+  color-scheme: light dark;
+  --paper: #f4f7fa;
+  --surface: #fff;
+  --ink: #162637;
+  --muted: #455769;
+  --link: #075f77;
+  --line: #d0dce5;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0f1822;
+    --surface: #141f2a;
+    --ink: #e9f2fa;
+    --muted: #becdd9;
+    --link: #9de7f5;
+    --line: #3a5063;
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.72 "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.wrap { width: min(46rem, 100% - 2rem); margin-inline: auto; }
+.skip {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0.5rem;
+  padding: 0.55rem 1rem;
+  background: var(--surface);
+  transform: translateY(-130%);
+}
+.skip:focus { transform: none; }
+.brand { display: block; font-weight: 750; font-size: 1.25rem; }
+.site-header { padding-block: 1.6rem 1.35rem; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1.35rem; margin-top: 0.4rem; }
+.site-nav a { padding-block: 0.3rem; }
+a { color: var(--link); text-underline-offset: 0.18em; }
+a:focus-visible { outline: 0.17rem solid var(--link); outline-offset: 0.2rem; }
+.site-nav [aria-current="page"] { font-weight: 700; }
+main {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: clamp(1rem, 5vw, 2.6rem);
+}
+h1, h2, h3 { line-height: 1.35; margin: 0; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.45rem); }
+h2 { font-size: 1.38rem; }
+h3 { font-size: 1.07rem; }
+.lead { color: var(--muted); font-size: 1.06rem; }
+section { border-top: 1px solid var(--line); padding-top: 1.6rem; margin-top: 1.6rem; }
+p { margin-block: 0.7rem; }
+ul, ol { padding-inline-start: 1.45rem; }
+li + li { margin-top: 0.55rem; }
+dt { margin-top: 0.8rem; font-weight: 720; }
+dd { margin: 0.18rem 0 0; color: var(--muted); }
+.contents { padding: 0.75rem 1rem; background: var(--paper); border-radius: 0.65rem; }
+.contents p { margin: 0; font-weight: 710; }
+.contents ul { margin-block: 0.3rem 0; }
+footer { color: var(--muted); font-size: 0.9rem; padding-block: 1.4rem; }
+
+@media print {
+  body { font-size: 10pt; }
+  .wrap { width: 100%; }
+  .skip, .site-nav, .contents { display: none; }
+  main { border: 0; padding: 0; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <header class="wrap site-header">
+    <strong class="brand">TimeCost</strong>
+    <nav class="site-nav" aria-label="TimeCost 문서">
+      <a href="support.html" aria-current="page">고객지원</a>
+      <a href="privacy.html">개인정보 처리방침</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <h1>고객지원</h1>
+    <p class="lead">TimeCost는 iPhone에서 선택한 앱의 사용시간을 시급으로 환산하고, 필요할 때 앱 사용을 제한합니다.</p>
+    <p>두비에이블(Do Be Able) · <a href="mailto:ljy4337@icloud.com?subject=TimeCost">ljy4337@icloud.com</a></p>
+    <nav class="contents" aria-label="고객지원 목차">
+      <ul>
+        <li><a href="#usage">사용시간이 0분이거나 갱신되지 않아요</a></li>
+        <li><a href="#lock">잠금을 해제해도 앱이 열리지 않아요</a></li>
+        <li><a href="#amount">금액은 어떻게 계산하나요?</a></li>
+        <li><a href="#settings">앱 선택과 권한을 바꾸고 싶어요</a></li>
+      </ul>
+    </nav>
+    <section id="usage">
+      <h2>사용시간이 0분이거나 갱신되지 않아요</h2>
+      <ol>
+        <li>TimeCost 설정에서 스크린 타임을 연결하고 ‘앱 추가·제거’에서 관리할 앱을 확인하세요. 카테고리를 골라도 목록이 비면 카테고리를 펼쳐 개별 앱을 선택해 보세요.</li>
+        <li>홈이나 리포트 맨 위에서 아래로 당긴 뒤 마지막 업데이트 시각을 확인하세요. iOS가 기록을 제공하기 전에는 0분으로 보이거나 이전 값이 남을 수 있습니다.</li>
+        <li>화면이 계속 비어 있다면 설정의 ‘사용시간 갱신 도움말’에서 ‘홈 보고서 다시 요청’을 누르세요. 스크린 타임을 연결하고 앱을 선택하면 이 버튼이 보입니다.</li>
+      </ol>
+      <p>선택한 앱의 사용시간만 포함합니다. 웹사이트와 선택하지 않은 앱의 사용시간은 제외되므로 iOS의 전체 합계와 다를 수 있습니다.</p>
+    </section>
+    <section id="lock">
+      <h2>잠금을 해제해도 앱이 열리지 않아요</h2>
+      <p>시간 잠금과 일일 사용 한도가 함께 적용될 수 있습니다. 홈에서 앱 카드를 누르고 두 설정을 각각 확인하세요.</p>
+      <dl>
+        <dt>시간 잠금</dt>
+        <dd>정한 시간 동안 앱을 잠급니다. ‘시간 잠금 해제’를 누르면 해당 시간 잠금만 끝납니다.</dd>
+        <dt>일일 사용 한도</dt>
+        <dd>‘일일 사용 한도’를 켜고 시간을 고른 뒤 ‘일일 한도 저장’을 누르세요. 남은 시간은 최근 사용 기록을 기준으로 계산합니다. iOS가 한도 도달을 확인하면 ‘오늘만 제한 해제’를 선택할 수 있습니다. 다음 날에는 한도가 다시 적용됩니다. iOS의 처리 시점에 따라 반영이 늦을 수 있습니다.</dd>
+        <dt>홈이 열리지 않을 때</dt>
+        <dd>설정의 ‘사용시간 갱신 도움말’에서 ‘진행 중인 시간 잠금 해제’를 선택하세요. 진행 중인 시간 잠금이 있을 때 표시됩니다. 확인하면 모든 시간 잠금이 종료되고 일일 한도는 유지됩니다.</dd>
+      </dl>
+      <p>잠금이 끝난 뒤에도 차단 화면이 보이면 TimeCost를 다시 열고 iPhone의 스크린 타임이나 다른 앱에서 설정한 제한도 확인하세요.</p>
+    </section>
+    <section id="amount">
+      <h2>금액은 어떻게 계산하나요?</h2>
+      <p>시급 12,000원으로 계산하면 30분은 6,000원입니다. 화면의 마이너스 표시는 그 시간의 가치를 뜻합니다. 돈이 출금되거나 청구되지 않습니다.</p>
+      <p>설정에서 시급이나 선택 앱을 바꾸면 이전 기간에도 새 기준을 적용합니다. 초 단위로 계산하고 원 단위로 반올림하므로 앱별 표시 금액을 더한 값과 전체 환산액에 차이가 날 수 있습니다.</p>
+    </section>
+    <section id="settings">
+      <h2>앱 선택과 권한을 바꾸고 싶어요</h2>
+      <p>설정의 ‘앱 추가·제거’에서 관리할 앱을 고르세요. 목록에서 앱을 제거하면 해당 앱의 일일 한도는 사라지며 이미 시작한 시간 잠금은 해제하거나 만료될 때까지 유지됩니다.</p>
+      <p>iPhone 설정의 스크린 타임에서 TimeCost의 접근을 취소할 수 있습니다. 접근을 허용하지 않으면 사용시간 보고와 앱 차단 기능을 이용할 수 없습니다.</p>
+    </section>
+    <section>
+      <h2>문제가 계속되나요?</h2>
+      <p><a href="mailto:ljy4337@icloud.com?subject=TimeCost">이메일로 문의하기</a> · iPhone 기종, iOS와 앱 버전, 문제가 발생한 단계만 알려 주세요. 시급, 사용 기록, 스크린 타임 화면이나 비밀번호는 보내지 마세요.</p>
+    </section>
+  </main>
+  <footer class="wrap">TimeCost · 두비에이블(Do Be Able)</footer>
+</body>
+</html>
