@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>개인정보 처리방침 · MacCTV</title><style>
+:root{color-scheme:light dark;--paper:#f9fbf9;--ink:#182820;--muted:#4b6156;--link:#146041;--edge:#d4e0d8}
+@media(prefers-color-scheme:dark){:root{--paper:#101a16;--ink:#eff6f1;--muted:#b4c7bc;--link:#90dfba;--edge:#334a40}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.025rem/1.78 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+header,main,footer{max-width:43rem;margin:auto;padding-inline:clamp(1.2rem,4vw,2rem)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.2rem;border-bottom:1px solid var(--edge);padding-block:1rem}
+nav strong{margin-right:auto;font-size:1.15rem;letter-spacing:-.035em}nav a,footer a{display:inline-block;padding-block:.5rem}
+h1,h2{line-height:1.38;letter-spacing:-.025em}h1{font-size:clamp(1.85rem,5.2vw,2.45rem);margin:2.6rem 0 .5rem}
+h2{font-size:1.22rem;margin:2.25rem 0 .55rem}p{margin:.5rem 0}a{color:var(--link);text-underline-offset:.22em}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+small,footer{font-size:.95rem;color:var(--muted)}footer{margin-top:2.6rem;padding-bottom:3.5rem}
+footer div{border-top:1px solid var(--edge);padding-top:1.15rem}aside{margin-top:.65rem;font-size:.93rem}
+</style></head>
+<body><header><nav aria-label="관련 문서"><strong>MacCTV</strong><a href="https://ljy4337.github.io/macctv/support.html">고객 지원</a></nav></header>
+<main><h1>개인정보 처리방침</h1>
+<small>시행일 2026-12-27</small>
+<h2>카메라와 사진</h2><p>Mac에서 감시를 켜거나 승인된 기기에서 실시간 보기를 시작하면 Mac 카메라가 작동합니다. 움직임과 시야 변화는 Mac에서 분석하며, 실제 도난 여부나 사람의 신원을 판단하지 않습니다. 음성은 수집하지 않습니다. 모바일 카메라는 기기 연결용 QR 코드를 읽을 때 사용합니다.</p>
+<h2>영상 전송</h2><p>실시간 영상과 요청한 활동 사진은 승인된 기기로 WebRTC를 통해 암호화해 보냅니다. 직접 연결이 어려우면 중계 서버를 거칠 수 있습니다. MacCTV 연결 서버는 영상과 사진 원본을 보관하지 않습니다. 기기 연결과 중계 과정에서 네트워크 주소가 처리됩니다.</p>
+<h2>기기 등록과 원격 제어</h2><p>연결 서버는 기기 식별자, 공개키, 기기 이름과 별칭, 연결 권한, 카메라·감시 상태, 제어 명령과 처리 결과, 활동 종류와 시각을 처리합니다. 기기 인증, 연결 관리와 기록 동기화에 사용합니다. 자동 등록을 허용할 때는 과도한 등록을 막기 위해 접속 IP에서 만든 해시값으로 24시간 동안 등록 횟수를 제한합니다. 광고나 다른 서비스에서의 행동 추적에 사용하지 않습니다.</p>
+<h2>알림과 선택적 오류 진단</h2><p>알림을 사용하면 Google Firebase Cloud Messaging과 Apple 푸시 알림 서비스를 통해 등록 토큰, 기기·활동 식별자와 알림 내용이 처리됩니다. 알림은 기기의 알림 설정에서 끌 수 있습니다. 오류 진단 공유는 기본적으로 꺼져 있습니다. 지원되는 기기에서 동의하면 Firebase Crashlytics에 설치 식별자, 기기·앱·운영체제 정보, 오류 코드와 호출 기록을 보냅니다. 진단 자료에 영상이나 사진을 첨부하지 않습니다.</p><aside><a href="https://firebase.google.com/support/privacy/">Firebase 개인정보 처리 안내</a></aside>
+<h2>보관과 삭제</h2><p>Mac의 활동 사진과 서버의 활동 기록은 기본 7일 동안 보관합니다. Mac 설정에서 1~30일로 바꿀 수 있습니다. 활동 기록을 삭제하면 서버에 반영되며, 오프라인이면 다음 연결 때 다시 시도합니다. 중복 복원을 막는 삭제 기록은 31일, 제어 명령은 24시간, 서버 감사 기록은 최대 7일을 기준으로 정리합니다. 직접 내보낸 파일은 저장한 곳에서 삭제하세요. 연결을 해제해도 기기 등록 정보와 공개키가 자동으로 삭제되지는 않습니다. 등록 정보의 삭제는 아래 문의처로 요청해 주세요.</p>
+<h2>서비스 제공과 국외 처리</h2><p>연결 정보와 활동 기록은 Cloudflare에서 처리합니다. 서비스 복구를 위해 최대 30일 전의 데이터가 복구본에 남을 수 있습니다. 연결 상태에 따라 영상과 사진의 암호화된 데이터가 Turnix 등 중계 서비스를 거칠 수 있습니다. 알림과 오류 진단에는 Apple과 Google의 서비스를 사용하며, 웹에서 지원 문서를 열면 GitHub Pages가 접속 IP 등 요청 정보를 처리합니다. 이들 서비스는 해외 서버를 사용할 수 있습니다. 외부 서비스의 기록에는 각 업체의 보관 정책이 적용됩니다.</p><aside><a href="https://developers.cloudflare.com/durable-objects/api/sqlite-storage-api/">Cloudflare 복구 정책</a> · <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages 접속 기록</a></aside>
+<h2>촬영 잠금과 권한 철회</h2><p>촬영을 막으려면 Mac에서 개인정보 보호 잠금을 켜거나 시스템 설정에서 카메라 권한을 끄세요. Mac의 등록 기기 목록이나 모바일의 연결된 Mac 설정에서 접근 권한을 해제할 수 있습니다. 진단 공유를 끄면 이후 공유를 중지하며, 이미 전송한 보고서는 회수되지 않습니다. Firebase는 주요 비정상 종료 기록과 관련 식별자를 90일 동안 보관합니다.</p>
+<h2>개인정보 문의와 방침 변경</h2><p>개인정보 열람·정정·삭제·처리정지와 동의 철회는 아래 운영자 이메일로 요청할 수 있습니다. 필요한 경우 본인 확인 절차를 안내합니다. 문의할 때 기기 인증키, QR 코드, 카메라 영상이나 사진을 보내지 마세요. 처리방침이 바뀌면 웹페이지에서 변경 내용과 적용일을 안내합니다.</p>
+<h2>문의하기</h2>
+<p>이진영 · <a href="mailto:ljy4337@icloud.com">ljy4337@icloud.com</a></p>
+</main>
+<footer><div><a href="https://ljy4337.github.io/macctv/support.html">고객 지원</a></div></footer></body></html>
